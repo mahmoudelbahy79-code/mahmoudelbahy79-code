@@ -1,25 +1,33 @@
-# Hi, I'm Mahmoud Mostafa
+![Mahmoud Mostafa](assets/banner.png)
 
-Computer science student and developer. I work on data science and full-stack web applications, and I like building tools that work in both Arabic and English.
+I study computer science and work on data analysis and web applications. Most of what I build starts with a question I actually had, and ends with something a person can open in a browser.
 
-## What I'm building
+## Projects
 
-- **[Financial Inclusion Atlas](https://github.com/mahmoudelbahy79-code/financial-inclusion-atlas)** — what actually drives account ownership across 161 economies. A reproducible World Bank WDI and Global Findex pipeline with two OLS models, tests and CI. Internet access alone explains 0.52 of account ownership and collapses once income enters the model; Egypt in 2024 sits 26 points below what its income and connectivity predict. [Live](https://mahmoudelbahy79-code.github.io/financial-inclusion-atlas/)
-- **[Egypt Air Quality](https://github.com/mahmoudelbahy79-code/egypt-air-quality)** — four years of hourly CAMS data for five Egyptian cities, 7,150 city-days, separating winter combustion pollution from spring Saharan dust. The worst day in the record is 12 September 2023. [Live](https://mahmoudelbahy79-code.github.io/egypt-air-quality/)
-- **[Your Gateway to Opportunities](https://github.com/mahmoudelbahy79-code/bawab)** — a platform for discovering scholarships, jobs, internships, courses and fellowships, built with React, TypeScript and Supabase: accounts, an admin dashboard, points and referrals, and an AI assistant. [Live](https://bawab-khaki.vercel.app)
-- **[FILELAB](https://github.com/mahmoudelbahy79-code/filelab)** — a local-first file toolbox: a bilingual browser interface with a local FastAPI service that does the conversions, so the files never leave the machine.
-- **[Falcon 9 landing prediction](https://github.com/mahmoudelbahy79-code/falcon9-capstone)** — the IBM Applied Data Science Capstone: data collection from the SpaceX API and web scraping, wrangling, exploratory analysis in pandas and SQL, interactive maps and dashboards, and the modelling notebooks.
+**[Financial Inclusion Atlas](https://github.com/mahmoudelbahy79-code/financial-inclusion-atlas)** · [live](https://mahmoudelbahy79-code.github.io/financial-inclusion-atlas/)
+What actually drives account ownership across 161 economies. A World Bank WDI and Global Findex panel, two OLS models, tests and CI. Internet access alone explains 0.52 of account ownership and collapses once income is in the model; Egypt in 2024 sits 26 points below what its income and connectivity predict.
 
-## Certifications
+**[Egypt Air Quality](https://github.com/mahmoudelbahy79-code/egypt-air-quality)** · [live](https://mahmoudelbahy79-code.github.io/egypt-air-quality/)
+Four years of hourly CAMS data for five Egyptian cities, 7,150 city-days, separating winter combustion from spring Saharan dust. The worst day in the record is 12 September 2023.
 
-- IBM Data Science Professional Certificate — Coursera, 2026
-- IBM Data Analyst Professional Certificate — Coursera, 2026
-- Google Data Analytics, Google IT Support and Google Project Management Professional Certificates — Coursera, 2026
+**[Egypt Research Map](https://github.com/mahmoudelbahy79-code/egypt-research-map)** · [live](https://mahmoudelbahy79-code.github.io/egypt-research-map/)
+A bibliometric map of Egyptian research from 2000 to 2024: output growth, field mix, and who Egypt publishes with.
 
-## Toolbox
+**[Name Match](https://github.com/mahmoudelbahy79-code/name-match)** · [live](https://mahmoudelbahy79-code.github.io/name-match/)
+Checks whether two spellings of a name are the same person, across Arabic and Latin script, and explains the comparison part by part. I built it after my own name appeared in four different spellings across my papers.
 
-Python (pandas, NumPy, scikit-learn) · SQL · Jupyter · TypeScript · React · Supabase · FastAPI · Git
+**[Application Timeline](https://github.com/mahmoudelbahy79-code/application-timeline)** · [live](https://mahmoudelbahy79-code.github.io/application-timeline/)
+Plans a university or scholarship application backwards from the deadline, in working days, with an .ics export.
 
-## Elsewhere
+**[Your Gateway to Opportunities](https://github.com/mahmoudelbahy79-code/bawab)** · [live](https://bawab-khaki.vercel.app)
+A platform for finding scholarships, jobs, internships and courses: accounts, an admin dashboard, points and referrals, an AI assistant. React, TypeScript and Supabase.
 
-[Portfolio](https://mahmoud-portfoli.vercel.app) · mahmoudelbahy79@gmail.com
+Older work: [FILELAB](https://github.com/mahmoudelbahy79-code/filelab), a local-first file toolbox; and the [Falcon 9 landing prediction](https://github.com/mahmoudelbahy79-code/falcon9-capstone) capstone from the IBM Data Science course.
+
+## Certificates
+
+IBM Data Science and IBM Data Analyst Professional Certificates, Coursera, 2026. Google Data Analytics, Google IT Support and Google Project Management, Coursera, 2026.
+
+## Contact
+
+mahmoudelbahy79@gmail.com · [Portfolio](https://mahmoud-portfoli.vercel.app)
