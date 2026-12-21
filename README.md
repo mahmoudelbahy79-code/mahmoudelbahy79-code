@@ -1,4 +1,4 @@
-![Mahmoud Mostafa](assets/banner.png)
+![Mahmoud Mostafa](https://raw.githubusercontent.com/mahmoudelbahy79-code/mahmoudelbahy79-code/main/assets/banner.png)
 
 I study computer science and work on data analysis and web applications. Most of what I build starts with a question I actually had, and ends with something a person can open in a browser.
 
