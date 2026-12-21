@@ -21,6 +21,9 @@ Checks whether two spellings of a name are the same person, across Arabic and La
 **[Application Timeline](https://github.com/mahmoudelbahy79-code/application-timeline)** · [live](https://mahmoudelbahy79-code.github.io/application-timeline/)
 Plans a university or scholarship application backwards from the deadline, in working days, with an .ics export.
 
+**[nasab](https://github.com/mahmoudelbahy79-code/nasab)**
+A Python package you can install, not a page you open. It normalises Arabic and Latin names into canonical keys, lists the spellings a name is written with, and compares two names part by part with the reason for each match. Same idea as Name Match, as a library and a command line, with ten commits of tests behind it.
+
 **[Your Gateway to Opportunities](https://github.com/mahmoudelbahy79-code/bawab)** · [live](https://bawab-khaki.vercel.app)
 A platform for finding scholarships, jobs, internships and courses: accounts, an admin dashboard, points and referrals, an AI assistant. React, TypeScript and Supabase.
 
